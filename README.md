@@ -6,6 +6,7 @@ Edit Flows is a generative model for variable-length sequences described in [Edi
 
 This repository has served as the basis for the following papers and projects:
 1. [Edit-Based Flow Matching for Temporal Point Processes](https://arxiv.org/abs/2510.06050) by David Lüdke\*, Marten Lienen\*, Marcel Kollovieh, Stephan Günnemann
+2. [Trajectory Matching: Discrete Flow Matching with Structured Actions](https://arxiv.org/abs/2610.32602) by Niklas Kemper, Marten Lienen, David Lüdke, Stephan Günnemann
 
 If you build on this code, please let me know and I will add your project above.
 
